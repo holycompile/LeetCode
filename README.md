@@ -134,4 +134,8 @@ The daily leetcode grinding is here !
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/holycompile/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/holycompile/LeetCode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
